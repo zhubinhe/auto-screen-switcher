@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+runs/
+*.log
+
+# Local private configs
+motion_yolo_person_config.local.json
